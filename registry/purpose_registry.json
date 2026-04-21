@@ -1,0 +1,46 @@
+{
+    "nodes": [
+        {
+            "id": "root",
+            "title": "Корневой раздел",
+            "parent": null,
+            "description": "Базовый корневой узел классификации промтов."
+        },
+        {
+            "id": "generation",
+            "title": "Генерация",
+            "parent": "root",
+            "description": "Промты, создающие новый текстовый контент."
+        },
+        {
+            "id": "content_creation",
+            "title": "Создание контента",
+            "parent": "generation",
+            "description": "Генерация текстового контента по заданным параметрам."
+        },
+        {
+            "id": "retrieval_augmented",
+            "title": "Генерация с извлечением",
+            "parent": "root",
+            "description": "Промты, работающие строго по предоставленному извлеченному контексту."
+        },
+        {
+            "id": "rag_answering",
+            "title": "Ответы по извлеченному контексту",
+            "parent": "retrieval_augmented",
+            "description": "Формирование ответа на вопрос пользователя строго на основе retrieved context."
+        },
+        {
+            "id": "transformation",
+            "title": "Трансформация",
+            "parent": "root",
+            "description": "Промты для переработки, преобразования и адаптации материалов."
+        },
+        {
+            "id": "prompt_refactoring",
+            "title": "Рефакторинг промтов",
+            "parent": "transformation",
+            "description": "Улучшение структуры и читаемости существующих промтов."
+        }
+    ]
+}
