@@ -13,6 +13,7 @@
 ```text
 prompt-library/
 ├─ README.md
+├─ meta/
 ├─ prompts/
 └─ registry/
    └─ purpose_registry.json
@@ -30,6 +31,13 @@ prompt-library/
 - `prompts/PRM-001_rag_answer_generator.json` — ответы на вопросы строго по retrieved context без внешних знаний.
 - `prompts/PRM-002_content_post_generator.json` — генерация структурированного контент-поста по заданным параметрам.
 - `prompts/PRM-003_prompt_refactor_assistant.json` — рефакторинг personal prompt по CLEAR в reusable шаблон.
+
+## Как добавить новый prompt
+
+- Создать новый JSON-файл в `prompts/` по формату `PRM-XXX_slug.json`.
+- Заполнить основные поля и содержательные блоки prompt.
+- Выбрать валидный `purpose_id` из `registry/purpose_registry.json`.
+- Добавить `test_cases` для проверки поведения prompt.
 
 ## Статус
 

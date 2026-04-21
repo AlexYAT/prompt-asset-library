@@ -1,0 +1,11 @@
+{
+    "prompt_assets_location": "Все prompt assets хранятся в каталоге prompts/.",
+    "flat_storage_reason": "Плоское хранение упрощает поиск, ревью и ручное сопровождение на стадии pre-alpha.",
+    "purpose_tree_location": "Дерево назначений хранится в registry/purpose_registry.json.",
+    "markdown_inside_json_reason": "Markdown хранится внутри JSON-полей, чтобы каждый prompt оставался self-contained.",
+    "what_it_simplifies": [
+        "Упрощает перенос и копирование отдельных prompt assets.",
+        "Упрощает git-историю изменений в одном месте.",
+        "Снижает порог входа для новых участников проекта."
+    ]
+}

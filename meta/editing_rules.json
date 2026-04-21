@@ -1,0 +1,42 @@
+{
+    "add_new_prompt": [
+        "Создать новый JSON-файл в prompts/ по шаблону PRM-XXX_slug.json.",
+        "Заполнить обязательные поля и содержательные разделы.",
+        "Выбрать корректный purpose_id из registry/purpose_registry.json.",
+        "Добавить минимум один example и тестовые сценарии в test_cases."
+    ],
+    "edit_existing_prompt": [
+        "Вносить изменения в существующий JSON-файл без разделения на дополнительные файлы.",
+        "Сохранять стабильный порядок полей и читаемый формат.",
+        "Проверять актуальность tags, summary и description_md после правок."
+    ],
+    "versioning_rules": {
+        "patch": "Мелкие исправления текста, формулировок и уточнений без изменения логики prompt.",
+        "minor": "Добавление новых переменных, блоков, тест-кейсов или заметных улучшений структуры.",
+        "major": "Существенное изменение поведения prompt, назначения или формата ожидаемого результата."
+    },
+    "required_fields": [
+        "id",
+        "title",
+        "slug",
+        "version",
+        "status",
+        "owner",
+        "purpose_id",
+        "tags",
+        "summary",
+        "description_md",
+        "clear",
+        "variables",
+        "template",
+        "examples",
+        "test_cases",
+        "notes",
+        "todo",
+        "comments",
+        "known_issues",
+        "history"
+    ],
+    "history_update_required": "После любых содержательных изменений нужно добавить запись в history с версией, датой и кратким описанием изменений.",
+    "purpose_id_validation_required": "Перед сохранением prompt нужно убедиться, что purpose_id существует в registry/purpose_registry.json."
+}

@@ -1,0 +1,12 @@
+{
+    "library_name": "Prompt Asset Library",
+    "version": "1.0.0",
+    "maturity": "pre-alpha",
+    "storage_format": "json-first",
+    "prompt_policy": "Один prompt хранится как один self-contained JSON-файл в каталоге prompts.",
+    "classification_model": "Древовидная модель через parent в purpose registry.",
+    "notes": [
+        "Проект развивается итеративно и может менять структуру на раннем этапе.",
+        "Фокус на простоте редактирования и прозрачности версионирования."
+    ]
+}
